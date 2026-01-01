@@ -1,0 +1,11 @@
+#python=3.10
+
+streamlit
+yfinance
+akshare
+pandas
+numpy
+matplotlib
+plotly
+scipy
+datetime
